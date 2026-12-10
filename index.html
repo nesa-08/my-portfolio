@@ -52,7 +52,6 @@ p {
 .card {
     display: inline-block;
     width: 480px;
-    max-width: 100%;
     margin: 8px;
     vertical-align: top;
 }
@@ -60,8 +59,8 @@ p {
 /* 正方形縮圖：寬高相同，多出來的部分裁切，不變形 */
 .thumb {
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    height: 480px;
+    object-fit: cover;
     display: block;
 }
 
@@ -114,9 +113,11 @@ p {
 
 
 /* 手機版：卡片佔滿一行，縮圖改成較矮的固定高度 */
-@media screen and (max-width:800px) {
+/* 手機版 */
+@media screen and (max-width: 800px) {
     .card {
         width: 95%;
+        max-width: 480px;
         display: block;
         margin: 8px auto;
     }
@@ -124,6 +125,7 @@ p {
     .thumb {
         width: 100%;
         height: auto;
+        object-fit: contain;
     }
 
     .video-wrap,
