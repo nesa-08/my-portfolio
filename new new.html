@@ -50,20 +50,20 @@ p {
 
 /* 每張卡片：固定寬度，並排顯示 */
 .card {
-	display: inline-block;
-	width: 480px;
-	margin: 8px;
-	vertical-align: top;
-	}
+    display: inline-block;
+    width: 480px;
+    max-width: 100%;
+    margin: 8px;
+    vertical-align: top;
+}
 
 /* 正方形縮圖：寬高相同，多出來的部分裁切，不變形 */
 .thumb {
-	width: 480px;
-	height: 650px;
-	object-fit: cover;
-	object-position: center;
-	display: block;
-	}
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
 
 /* 影片區域 */
 .media-row {
@@ -114,15 +114,24 @@ p {
 
 
 /* 手機版：卡片佔滿一行，縮圖改成較矮的固定高度 */
-@media screen and (max-width:800px){
-	.card { width: 100%; display: block; margin: 8px 0; }
-	.thumb { width: 100%; height: 200px; }
-        .video-wrap,
-        .video-actions,
-        .desc {
-               width: 95%;
-         }
-	}
+@media screen and (max-width:800px) {
+    .card {
+        width: 95%;
+        display: block;
+        margin: 8px auto;
+    }
+
+    .thumb {
+        width: 100%;
+        height: auto;
+    }
+
+    .video-wrap,
+    .video-actions,
+    .desc {
+        width: 95%;
+    }
+}
 
 </style>
 </head>
@@ -283,11 +292,11 @@ function toggle(id){
     </div>
 
     <p id="videoDesc2" class="desc" style="display:none;">
-        去年，我在 Instagram 上聽見 JVKE 與 Annika Wells 合作的〈her〉後，便立刻喜歡上了這個版本。對我而言，Annika Wells 的部分就像是在回應 JVKE 前面以男性視角唱出的「我找到了一個女孩」，再以女性視角回應「我找到了一個男孩」。我很喜歡這樣的編排，不僅讓整首歌更有層次，也營造出男女雙方對話的感覺，加上細膩又觸動人心的歌詞，讓我對這個版本印象深刻。
+        去年我在 Instagram 上聽見 JVKE 與 Annika Wells 合作的〈her〉後，便立刻喜歡上了這首歌。對我而言，Annika Wells 的部分不僅讓整首歌更有層次，也營造出男女雙方對話的感覺，加上細膩又觸動人心的歌詞，讓我對這個版本印象深刻。
 
         當時網路上有許多使用這首歌製作的剪輯影片，JVKE 和 Annika Wells 也舉辦了相關的影片剪輯比賽。後來，我又偶然看到一位創作者使用漫畫製作 MMV，便突然有了靈感：何不自己也來嘗試呢？
 
-        這是我第一次製作 MMV。身為資深韓漫愛好者，我立刻想到了《只為尋求丈夫的支持》，因為女主角的心境與這首歌所傳達的情感十分契合。確定素材後，我便到 Pinterest 尋找圖片，同時觀察其他創作者使用的剪輯軟體，最後選擇了自己從未接觸過的 Alight Motion，開始從零摸索。
+        這是我第一次製作 MMV。身為資深韓漫愛好者，我立刻想到了《只為尋求丈夫的支持》，因為女主角(露比)與這首歌所傳達的情感十分契合。確定素材後，我便到 Pinterest 尋找圖片，同時觀察其他創作者使用的剪輯軟體，最後選擇了自己從未接觸過的 Alight Motion，開始從零摸索。
 
         製作過程比想像中困難許多，光是熟悉軟體就花了不少時間。為了讓畫面更精緻，我將人物與背景逐一分離，再利用 AI 補齊缺失的部分，希望轉場時兩者能產生些微的時間差，營造更有層次的動態效果。從調整圖片清晰度、反覆去背到生成素材，完成前置作業後，才開始編排轉場與每張圖片的動畫，最後才進入字幕製作。
 
