@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我的作品集</title>
+
+<style>
+body {
+	background-color : #F4F1EA;
+	font-family : '思源宋體';
+	}
+
+header {
+	background-color: #C9B8A6;
+	text-align: center;
+	padding: 40px 20px;
+	margin-bottom: 40px;
+	}
+
+h1 {
+	font-family : '思源宋體';
+	color : #3D2F28;
+	margin-bottom: 10px;
+	}
+
+h4 {
+	font-family : '思源宋體';
+	color : #5E4739;
+	margin-top: 0;
+	}
+
+h2 {
+	font-family : '思源宋體';
+	color : #3D2F28;
+	text-align: center;
+	}
+
+h3 {
+	font-family : '思源宋體';
+	color : #5E4739;
+	}
+
+p {
+	font-family : '思源宋體';
+	color : #7F6452;
+	white-space: pre-line;
+	}
+
+/* 每張卡片：固定寬度，並排顯示 */
+.card {
+	display: inline-block;
+	width: 480px;
+	margin: 8px;
+	vertical-align: top;
+	}
+
+/* 正方形縮圖：寬高相同，多出來的部分裁切，不變形 */
+.thumb {
+	width: 480px;
+	height: 650px;
+	object-fit: cover;
+	object-position: center;
+	display: block;
+	}
+
+/* 影片區域 */
+.media-row {
+    margin: 24px auto;
+    text-align: center;
+}
+
+/* 影片標題 */
+.media-row h3 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/* 影片外框：控制影片大小及置中 */
+.video-wrap {
+    position: relative;
+    width: 55%;
+    max-width: 900px;
+    margin: 0 auto;
+    aspect-ratio: 16 / 9;
+}
+
+/* 影片本身 */
+.video-wrap iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* 影片說明按鈕 */
+.video-actions {
+    width: 55%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* 影片說明文字 */
+.desc {
+    width: 55%;
+    max-width: 900px;
+    margin: 12px auto;
+    text-align: left;
+}
+
+
+/* 手機版：卡片佔滿一行，縮圖改成較矮的固定高度 */
+@media screen and (max-width:800px){
+	.card { width: 100%; display: block; margin: 8px 0; }
+	.thumb { width: 100%; height: 200px; }
+        .video-wrap,
+        .video-actions,
+        .desc {
+               width: 95%;
+         }
+	}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>我的作品集</h1>
+<h4>多媒體學習成果+個人影像剪輯</h4>
+</header>
+
+<h2>Photoshop作品</h2>
+
+<!-- ========== 第一排 ========== -->
+<div class="gallery-row" style="text-align:center;">
+
+<div class="card">
+<h3>是你在找我嗎－中秋版</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1795799003283_IMG_3869.jpeg?alt=media&token=c9094884-5b04-45ad-a4ce-a9220cb32069" alt="是你在找我嗎－中秋版"style="object-position: 50% 25%;">
+<div style="text-align:left;">
+<button onclick="toggle('desc1')">▸ 作品說明</button>
+<p id="desc1" style="display:none;">看到「嫦娥奔月」這張圖時，我意外聯想到童話故事《金銀斧頭》。因為後羿張開雙手的姿勢，讓我覺得很像故事中湖中精靈拿著金斧頭和銀斧頭的畫面。這時又靈光一閃，想到《巴啦啦小魔仙》的魔法棒，覺得放上去應該會很有趣，於是選了一支粉色的魔法棒，並在他的右手放上一個圓形月餅。沒想到組員看到後，說很像艾莎加冕時，一手拿著權杖、一手拿著球的樣子XDD。
+
+另外，在組員的建議下，我也嘗試將柚子翻轉，意外發現兩個柚子拼在一起竟然很像月亮。最後想到月兔時，又聯想到《愛麗絲夢遊仙境》中的兔子先生，於是便決定在嫦娥身上放上一隻兔子，讓整個畫面多了一點童話般的趣味。</p>
+</div>
+</div>
+
+<div class="card">
+<h3>祝小麥教師節快樂</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1790265363247_IMG_2480.jpeg?alt=media&token=4be324bf-98c7-4cda-8417-6e13dd33119e&fbclid=IwVERFWAVzMFVleHRuA2FlbQIxMQBwZG9mAWZkaWQWUS636OeHXwsxVPvyCvbD_LRDh7LI0nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR9J_X8_d0b7GNZb-PzqjdTIhAzxGahuCst4sAef_3lNu-LLZI6WHvMBmJy9Kg_aem_KNmkbnRHXLwairCKLYBP3Q" alt="祝小麥教師節快樂"style="object-position: 50% 21%;">
+<div style="text-align:left;">
+<button onclick="toggle('desc2')">▸ 作品說明</button>
+<p id="desc2" style="display:none;">老師提供《鬼滅之刃》的圖片後，我便想到可以選擇自己喜歡的角色，再將老師的形象合成進去。於是上網搜尋了《黑蓮花攻略手冊》中慕聲的 Cosplay 照片，並挑選了一張眉眼沒有被遮擋的圖片，方便後續合成。接著將老師的五官個別選取出來，調整角度與大小，再與原圖融合，讓整體看起來更加自然。最後，在圖片上方加入一張與教師節主題相關的匾額，並在旁邊放上兩個小麥穗，呼應老師的名字「小麥」，讓作品多了一點專屬於老師的小巧思。</p>
+</div>
+</div>
+
+<div class="card">
+<h3>後藤進平海報</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1792334797900_IMG_2949.jpeg?alt=media&token=8a5f1c6f-cbf5-41fa-90a3-63abdb100015&fbclid=IwVERFWAVzO8JleHRuA2FlbQIxMQBwZG9mAWZkaWQWUS7SQF4cFbUjYSWkIUXMDZfqoud6LHNydGMGYXBwX2lkCjY2NjgzNjc5NzkAAR9bwzINsihkz0rylIEki5X9QiwlPJbOcW_N9NujgkXv0Okp-N6KqGJpRkaUUw_aem_wiW0NPCC1Tcll1ttsf4GOA" alt="後藤進平海報">
+<div style="text-align:left;">
+<button onclick="toggle('desc3')">▸ 作品說明</button>
+<p id="desc3" style="display:none;">自從動漫播出後，就深深陷入後藤進平的魅力之中，完全無法自拔(/ω＼)後來又偶然刷到一個很好看的海報排版，便決定也來幫他設計一張專屬海報，把自己對這個角色滿滿的喜愛都融入作品裡(´▽ʃ♡ƪ)。
+
+在畫面設計上，除了放入他說過的經典台詞，也加入了對話框中的武士刀，以及參考漫畫分鏡，讓畫面呈現斜向延伸的視覺效果，希望整體看起來更有漫畫感。
+
+後來和白皮皮討論時，皮皮建議可以在人物後方加上一層光暈，讓主角更突出。實際嘗試之後，雖然前後的差異沒有到非常明顯，但仔細看還是覺得整體畫面變得更有層次，也精緻了不少！</p>
+</div>
+</div>
+
+</div>
+
+
+<!-- ========== 第二排 ========== -->
+<div class="gallery-row" style="text-align:center;">
+
+<div class="card">
+<h3>吶喊1.0</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1790958374174_%E6%B5%B7%E5%A0%B1.jpg?alt=media&token=06c37fb0-8a7d-46d4-aaa1-678a03a03d28" alt="吶喊1.0" style="object-position: 1% 50%;">
+<div style="text-align:left;">
+<button onclick="toggle('desc4')">▸ 作品說明</button>
+<p id="desc4" style="display:none;">看到這個組名時，我第一時間便聯想到梵谷的《吶喊》，於是想到可以將原本的背景替換成畫風相近的稻田，藉此呼應「小麥」這個主題。接著又聯想到希臘神話中掌管農業與豐收的女神狄蜜特，覺得如果能將她融入畫面，並把她的臉替換成小麥，讓小麥化身為農業女神，應該會很有趣。最後再搭配半圓形排列的文字，營造出被不安情緒層層包圍的感覺，讓整體畫面更有戲劇性，也增添了一點荒誕又有趣的氛圍。</p>
+</div>
+</div>
+
+<div class="card">
+<h3>吶喊2.0</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1791016129943_IMG_2582.jpeg?alt=media&token=50b2ccdc-401a-48a0-94a4-e286cf63570f" alt="吶喊2.0" style="object-position: 1% 70%;">
+<div style="text-align:left;">
+<button onclick="toggle('desc5')">▸ 作品說明</button>
+<p id="desc5" style="display:none;">在第三次轉機的探險時，我看到同學提到可以將整張圖的色調改成比較陰森、恐怖的冷色調，同時也看到另一位同學使用字體重疊的效果，因此決定嘗試看看。
+
+我將原本金黃色的稻田透過負片效果轉換成藍色彼岸花般的感覺，同時改變字體，並將原本的遮色片改成血漬，再加入字體重疊的效果。另外，我將「吶喊」的人物以類似 X 光的效果呈現，想表現出受到驚嚇後彷彿靈魂出竅的感覺，並在小麥手上加入刀子，呈現被追殺的緊張感。
+
+在道路的盡頭，我加上了棺材，呈現小麥從棺材裡走出的畫面；地面則將它想像成奈何橋，讓整個場景變成即使到了地府，小麥依然窮追不捨的情境。</p>
+</div>
+</div>
+
+<div class="card">
+<h3>吶喊3.0</h3>
+<img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1792242055104_IMG_2942.jpeg?alt=media&token=fc655c4d-a16c-4c31-9888-88d63f039b40&fbclid=IwVERFWAVzNMhleHRuA2FlbQIxMQBwZG9mAWZkaWQWUS636OeHXwsxVPvyCvbD_LRDh7LI0nNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAARJ9_X8_d0b7GNZb-PzqjdTIhAzxGahuCst4sAef_3lNu-LLZI6WHvMBmJy9Kg_aem_KNmkbnRHXLwairCKLYBP3Q" alt="吶喊3.0"style="object-position: 1% 70%;">
+<div style="text-align:left;">
+<button onclick="toggle('desc6')">▸ 作品說明</button>
+<p id="desc6" style="display:none;">延續第三次轉機的作品進行改編，希望呈現小麥如鬼魅般從遠方瞬間閃現、逼近的效果。此外也根據同學的回饋，將字體調整為扭曲的效果，使整體視覺更貼合被驚嚇的感覺。</p>
+</div>
+</div>
+</div>
+
+
+<script>
+function toggle(id){
+  var el = document.getElementById(id);
+  if(el.style.display === 'none') {
+    el.style.display = 'block';
+  } else {
+    el.style.display = 'none';
+  }
+}
+</script>
+
+
+
+
+
+<a href="https://drive.google.com/file/d/1QzFaJgH5zqdPuD6va2BvlpBaMAKhu6_O/view?usp=drivesdk">▶ 點此觀看影片</a>
+
+
+
+<h2>Premiere Pro作品</h2>
+
+<div class="media-row">
+
+    <h3>《偽裝戀愛》台詞向FMV</h3>
+
+    <div class="video-wrap">
+        <iframe
+            src="https://www.youtube.com/embed/Rkd7Hz8lbcg"
+            title="《偽裝戀愛》台詞向FMV"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="video-actions">
+        <button onclick="toggle('videoDesc1')">▸ 作品說明</button>
+    </div>
+
+    <p id="videoDesc1" class="desc" style="display:none;">
+        *電腦裝置播放時若沒有人聲，需要關閉「聲音設定」中的「音訊增強」。
+
+        這次嘗試把兩首歌接在一起，並搭配變速效果呈現。前半段想配合歌曲Towards the Light的意境，呈現伊俊（男主）原本封閉自己的內心，到遇見在熙（女主）後，慢慢有了敞開心扉、勇敢去愛的勇氣。後半段則是想透過Anticipation呈現兩人在經歷各種風波後，終於決定坦誠面對彼此的感情，並一起面對接下來的困難。若之後有時間會想再幫文字加上文字動畫。
+    </p>
+
+</div>
+
+
+
+
+
+<h2>Alight Motion作品</h2>
+
+<div class="media-row">
+
+    <h3>《只為尋求丈夫的支持》mmv</h3>
+
+    <div class="video-wrap">
+        <iframe
+            src="https://www.youtube.com/embed/C2rs-Om_xRM?si=jkK6j08mBEITbPl4"
+            title="《只為尋求丈夫的支持》mmv"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="video-actions">
+        <button onclick="toggle('videoDesc2')">▸ 作品說明</button>
+    </div>
+
+    <p id="videoDesc2" class="desc" style="display:none;">
+        去年，我在 Instagram 上聽見 JVKE 與 Annika Wells 合作的〈her〉後，便立刻喜歡上了這個版本。對我而言，Annika Wells 的部分就像是在回應 JVKE 前面以男性視角唱出的「我找到了一個女孩」，再以女性視角回應「我找到了一個男孩」。我很喜歡這樣的編排，不僅讓整首歌更有層次，也營造出男女雙方對話的感覺，加上細膩又觸動人心的歌詞，讓我對這個版本印象深刻。
+
+        當時網路上有許多使用這首歌製作的剪輯影片，JVKE 和 Annika Wells 也舉辦了相關的影片剪輯比賽。後來，我又偶然看到一位創作者使用漫畫製作 MMV，便突然有了靈感：何不自己也來嘗試呢？
+
+        這是我第一次製作 MMV。身為資深韓漫愛好者，我立刻想到了《只為尋求丈夫的支持》，因為女主角的心境與這首歌所傳達的情感十分契合。確定素材後，我便到 Pinterest 尋找圖片，同時觀察其他創作者使用的剪輯軟體，最後選擇了自己從未接觸過的 Alight Motion，開始從零摸索。
+
+        製作過程比想像中困難許多，光是熟悉軟體就花了不少時間。為了讓畫面更精緻，我將人物與背景逐一分離，再利用 AI 補齊缺失的部分，希望轉場時兩者能產生些微的時間差，營造更有層次的動態效果。從調整圖片清晰度、反覆去背到生成素材，完成前置作業後，才開始編排轉場與每張圖片的動畫，最後才進入字幕製作。
+
+        其中最費工的部分是歌曲後半段的「her」。為了呈現閃閃發光的效果，我使用三種字體交替呈現，每一個字都是手動拖曳、逐一排列完成的。
+
+        現在回頭看，還是很佩服當初的自己，竟然能在完全不熟悉軟體的情況下，靠著不斷摸索與嘗試完成這支作品。雖然過程相當耗時，但也讓我體會到研究剪輯軟體、設計特效，並將腦中的想法實際呈現出來的樂趣。
+
+    </p>
+
+</div>
+
+
+
+
+<h2>Inshot作品</h2>
+
+<div class="media-row">
+
+    <h3>《背著善宰跑》Call Back</h3>
+
+    <div class="video-wrap">
+        <iframe
+            src="https://www.youtube.com/embed/Vfh7SD38NUU"
+            title="《背著善宰跑》Call Back"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="video-actions">
+        <button onclick="toggle('videoDesc3')">▸ 作品說明</button>
+    </div>
+
+    <p id="videoDesc3" class="desc" style="display:none;">
+        看完《背著善宰跑》後，我便一直想為這部劇剪一支影片，畢竟已經很久沒有如此喜歡一部作品了。後來在網路上看到別人剪輯的 Call Back，便也想自己嘗試看看。
+
+        這是我第一次用純音樂剪輯 FMV。一開始，我上網搜尋帶有救贖感的 BGM，最後從〈Daylight〉和〈Collapsing World〉兩首歌中，分別試剪了一小段，最終覺得〈Daylight〉更符合自己想呈現的氛圍與節奏，便決定選用它。
+
+        在我聽來，這首歌有著不同的情緒層次，彷彿分成了好幾個章節，於是我便依照情緒變化切分段落，再開始蒐集素材。由於當時曾在短時間內重刷兩遍，對劇情和畫面都相當熟悉，因此很快就能找到需要的片段。
+
+        這支影片並沒有加入太多台詞，因為我想呈現的重點是 Call Back。《背著善宰跑》是一部穿越劇，女主角無論回到過去多少次，男主角始終會做出相同的選擇。我想透過不同時空中相互呼應的畫面，傳達一份始終如一的心意。
+
+        這支作品一直是我心中很有遺憾的白月光。當初是使用平板剪輯，還沒有接觸電腦剪輯軟體，因此原始專案檔也隨著平板故障而遺失，如今只剩下手機裡保存的成品影片。如果還有機會重新編輯，我很想重新調整人聲與背景音樂的比例、提升畫質，也替換掉部分不夠滿意的畫面。每次回頭看，都會覺得有些可惜，卻也因為如此，這支影片對我而言始終有著特別的意義。
+
+    </p>
+
+</div>
+
+
+
+
+<div class="media-row">
+
+    <h3>《月鱗綺紀》-霧妄拾光MV</h3>
+
+    <div class="video-wrap">
+        <iframe
+            src="https://www.youtube.com/embed/xBRcpmP5cvs?si=ASAvBW9GFftUDzt8"
+            title="《月鱗綺紀》-霧妄拾光MV"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+    </div>
+
+    <div class="video-actions">
+        <button onclick="toggle('videoDesc4')">▸ 作品說明</button>
+    </div>
+
+    <p id="videoDesc4" class="desc" style="display:none;">
+        當時我在滑 Instagram 時，偶然看到了其他人剪輯《霧妄拾光》的片段，歌曲與畫面的搭配都很好，尤其喜歡開頭兩人針鋒相對的氛圍，於是抱著好奇的心態去看了這部劇。沒想到看完後，完全被陳都靈的美貌迷得不知天地為何物，便決定替他們這對副 CP 剪一部影片。
+
+        接著我立刻打開平板搜尋古風純音樂 BGM，最後選中了《歸零》。其實原本想把這首歌留給其他更喜歡的古裝劇，但轉念一想，自己很少看古裝劇，這次不用也不知道要等到何時，於是便決定使用它。
+
+        影片以初遇到相伴為敘事主線，沒有加入太多台詞，而是希望畫面能隨著音樂自然流動，呈現如流水般絲滑的感覺。最滿意的部分是中段嘗試了新的剪輯手法，利用人物表情與動作的細微變化，呈現思考與回憶之間的切換，讓畫面轉換更加自然。
+    </p>
+
+</div>
+
+
+
+
+
+
+</body>
+</html>
+
