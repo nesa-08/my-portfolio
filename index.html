@@ -10,6 +10,7 @@
 body {
 	background-color : #F4F1EA;
 	font-family : '思源宋體';
+        padding-bottom: 110px;
 	}
 
 header {
@@ -114,7 +115,6 @@ p {
 }
 
 
-/* 手機版：卡片佔滿一行，縮圖改成較矮的固定高度 */
 /* 手機版 */
 @media screen and (max-width: 800px) {
     .card {
@@ -135,24 +135,25 @@ p {
     .desc {
         width: 95%;
     }
-	
-	.music-player {
-        right: 10px;
-        bottom: 65px;
-        width: 190px;
-        padding: 8px;
+
+    .music-player {
+        right: 8px;
+        bottom: 75px;
+        width: 165px;
+        padding: 6px;
+    }
 }
 
-	
 .footer {
     background-color: #C9B8A6;
     padding: 13px 0;
     width: 100%;
     overflow: hidden;
     box-sizing: border-box;
+    margin-bottom: 20px;
 }
 
-	
+
 .scroll-text {
     display: inline-block;
     width: max-content;
@@ -162,7 +163,7 @@ p {
     animation: scroll 25s linear infinite;
 }
 
-	
+
 @keyframes scroll {
     from {
         transform: translateX(100vw);
@@ -173,28 +174,28 @@ p {
 }
 
 
-	
 .music-player {
     position: fixed;
-    right: 20px;
-    bottom: 65px;
+    right: 12px;
+    bottom: 75px;
     z-index: 1000;
 
     background-color: #C9B8A6;
-    padding: 12px;
-    width: 230px;
-    border-radius: 10px;
+    padding: 8px;
+    width: 180px;
+    border-radius: 8px;
 
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
 
-
 .music-player p {
     font-family: '思源宋體';
     color: #5E4739;
-    margin: 0 0 8px 0;
+    font-size: 13px;
+    margin: 0 0 5px 0;
     text-align: center;
 }
+
 
 .music-player audio {
     width: 100%;
@@ -202,7 +203,6 @@ p {
 
 
 
-	
 </style>
 </head>
 
@@ -306,6 +306,8 @@ function toggle(id){
 
 
 
+
+
 <h2>Premiere Pro作品</h2>
 
 <div class="media-row">
@@ -337,6 +339,7 @@ function toggle(id){
 
         在敘事安排上，前半段希望配合《Towards the Light》的意境，呈現男主角(伊俊)原本封閉內心、不輕易向他人敞開心扉，卻在遇見女主角(在熙)後，逐漸找回敞開心扉、勇敢去愛的勇氣。後半段則透過《Anticipation》，描繪兩人在經歷種種風波後，終於決定坦誠面對彼此的感情，並肩迎接未來挑戰的過程。
 
+
     </p>
 
 </div>
@@ -349,12 +352,12 @@ function toggle(id){
 
 <div class="media-row">
 
-    <h3>《只為尋求丈夫的支持》MMV</h3>
+    <h3>《只為尋求丈夫的支持》mmv</h3>
 
     <div class="video-wrap">
         <iframe
             src="https://www.youtube.com/embed/C2rs-Om_xRM?si=jkK6j08mBEITbPl4"
-            title="《只為尋求丈夫的支持》mmv"
+            title="《只為尋求丈夫的支持》MMV"
             referrerpolicy="strict-origin-when-cross-origin"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
@@ -414,7 +417,7 @@ function toggle(id){
 
         在我聽來，這首歌有著不同的情緒層次，彷彿分成了好幾個章節，於是我便依照情緒變化切分段落，再開始蒐集素材。由於當時曾在短時間內重刷兩遍，對劇情和畫面都相當熟悉，因此很快就能找到需要的片段。
 
-        這支影片並沒有加入太多台詞，因為我想呈現的重點是 Call Back。我想透過不同時空中相互呼應的畫面，傳達一份始終純粹如一的心意。
+        這支影片並沒有加入太多台詞，因為我想呈現的重點是 Call Back。我想透過不同時空中相互呼應的畫面，傳達一份始終如一的心意。
 
         這支作品一直是我心中很有遺憾的白月光。當初是使用平板剪輯，還沒有接觸電腦剪輯軟體，因此原始專案檔也隨著平板故障而遺失，如今只剩下手機裡保存的成品影片。如果還有機會重新編輯，我很想重新調整人聲與背景音樂的比例、提升畫質，也替換掉部分不夠滿意的畫面。每次回頭看，都會覺得有些可惜，卻也因為如此，這支影片對我而言始終有著特別的意義。
 
@@ -453,7 +456,10 @@ function toggle(id){
 
 </div>
 
-	
+
+
+
+
 <footer class="footer">
     <div class="scroll-text">
         Let life be beautiful like summer flowers and death like autumn leaves.
@@ -468,8 +474,9 @@ function toggle(id){
         <source src="music/song.mp3" type="audio/mpeg">
         你的瀏覽器不支援音訊播放。
     </audio>
-	
-	
+</div>
+
+
 </body>
 </html>
 
