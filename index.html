@@ -137,24 +137,29 @@ p {
     }
 }
 
+	
 .footer {
     background-color: #C9B8A6;
-    padding: 15px 0;
+    padding: 13px 0;
+    width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
 }
 
 	
 .scroll-text {
+    display: inline-block;
+    width: max-content;
+    font-family: '思源宋體';
     color: #5E4739;
     white-space: nowrap;
-    overflow: hidden;
-    animation: scroll 15s linear infinite;
+    animation: scroll 25s linear infinite;
 }
 
-
-
+	
 @keyframes scroll {
     from {
-        transform: translateX(100%);
+        transform: translateX(100vw);
     }
     to {
         transform: translateX(-100%);
