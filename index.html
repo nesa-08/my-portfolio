@@ -137,6 +137,24 @@ p {
     }
 }
 
+.scroll-text {
+    white-space: nowrap;
+    overflow: hidden;
+    animation: scroll 20s linear infinite;
+}
+
+
+
+@keyframes scroll {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+	
 </style>
 </head>
 
@@ -387,9 +405,12 @@ function toggle(id){
 
 </div>
 
-
-
-
+	
+<footer class="footer">
+    <div class="scroll-text">
+        Let life be beautiful like summer flowers and death like autumn leaves.
+    </div>
+</footer>
 
 
 </body>
