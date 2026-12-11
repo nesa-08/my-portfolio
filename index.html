@@ -495,17 +495,20 @@ function toggle(id){
 
 <script>
 const music = document.getElementById("bg-music");
-const toggle = document.getElementById("music-toggle");
+const toggleButton = document.getElementById("music-toggle");
 
-toggle.addEventListener("click", function() {
+toggleButton.addEventListener("click", function() {
     if (music.paused) {
-        music.play();
-        toggle.textContent = "Ⅱ";
-        toggle.setAttribute("aria-label", "暫停音樂");
+        music.play().then(function() {
+            toggleButton.textContent = "Ⅱ";
+            toggleButton.setAttribute("aria-label", "暫停音樂");
+        }).catch(function(error) {
+            console.log("音樂播放失敗：", error);
+        });
     } else {
         music.pause();
-        toggle.textContent = "▶";
-        toggle.setAttribute("aria-label", "播放音樂");
+        toggleButton.textContent = "▶";
+        toggleButton.setAttribute("aria-label", "播放音樂");
     }
 });
 </script>
