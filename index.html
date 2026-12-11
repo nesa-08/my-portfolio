@@ -136,10 +136,10 @@ p {
     }
 
     .music-player {
-       right: 8px;
-       bottom: 75px;
-       width: 180px;
-       padding: 5px;
+        right: 8px;
+        bottom: 75px;
+        width: 110px;
+        padding: 6px 8px;
      }
 }
 
@@ -178,27 +178,36 @@ p {
     right: 12px;
     bottom: 75px;
     z-index: 1000;
-
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
     background-color: #C9B8A6;
-    padding: 6px;
-    width: 200px;
+    padding: 9px 12px;
+    width: 130px;
     box-sizing: border-box;
-    border-radius: 8px;
-
+    border-radius: 20px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.15);
 }
 
-	
-.music-player p {
-    font-family: '思源宋體';
-    color: #5E4739;
-    font-size: 12px;
-    margin: 0 0 4px 0;
-    text-align: center;
-}
 
-.music-player audio {
-    width: 100%;
+
+@media screen and (max-width: 800px) {
+    .music-player {
+        right: 8px;
+        bottom: 75px;
+        width: 105px;
+        padding: 6px 8px;
+        gap: 5px;
+    }
+
+    .music-player span {
+        font-size: 10px;
+    }
+
+    .music-player button {
+        font-size: 13px;
+    }
 }
 
 
@@ -472,13 +481,37 @@ function toggle(id){
     </div>
 </footer>
 
-<div class="music-player">
-    <p>♫ PLAY ME!</p>
 
-    <audio controls loop>
+
+<div class="music-player">
+    <span>♫ PLAY ME!</span>
+    <button id="music-toggle" aria-label="播放音樂">▶</button>
+
+    <audio id="bg-music" loop>
         <source src="./梅雨霁.mp3" type="audio/mpeg">
     </audio>
 </div>
+
+
+<script>
+const music = document.getElementById("bg-music");
+const toggle = document.getElementById("music-toggle");
+
+toggle.addEventListener("click", function() {
+    if (music.paused) {
+        music.play();
+        toggle.textContent = "Ⅱ";
+        toggle.setAttribute("aria-label", "暫停音樂");
+    } else {
+        music.pause();
+        toggle.textContent = "▶";
+        toggle.setAttribute("aria-label", "播放音樂");
+    }
+});
+</script>
+
+
+
 
 </body>
 </html>
