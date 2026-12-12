@@ -134,14 +134,61 @@ p {
     .desc {
         width: 95%;
     }
-
-    .music-player {
-        right: 8px;
-        bottom: 75px;
-        width: 110px;
-        padding: 6px 8px;
-     }
 }
+
+
+
+/* 平板版 */
+@media screen and (min-width: 801px) and (max-width: 1200px) {
+
+    /* 每排兩張圖片，左右並排 */
+    .card {
+        width: calc(50% - 24px);
+        max-width: 380px;
+        margin: 8px;
+        display: inline-block;
+        vertical-align: top;
+        box-sizing: border-box;
+    }
+
+    /* 圖片放大，保持比例 */
+    .thumb {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* 影片尺寸 */
+    .video-wrap {
+        width: 75%;
+        max-width: 900px;
+    }
+
+    .video-actions,
+    .desc {
+        width: 75%;
+    }
+
+
+    /* 音樂播放器 */
+    .music-player {
+        right: 10px;
+        bottom: 75px;
+        width: 115px;
+        padding: 8px 10px;
+        gap: 6px;
+    }
+
+    .music-player span {
+        font-size: 10px;
+    }
+
+    .music-player button {
+        font-size: 14px;
+    }
+} /* 平板版結束 */
+
+
 
 .footer {
     background-color: #C9B8A6;
@@ -281,6 +328,7 @@ p {
 </div>
 
 <div class="card">
+
 <h3>吶喊2.0</h3>
 <img class="thumb" src="https://firebasestorage.googleapis.com/v0/b/kf-mvp-2cdbe.firebasestorage.app/o/communities%2FKJlL6MI3NUoodK2NLSFc%2F1791016129943_IMG_2582.jpeg?alt=media&token=50b2ccdc-401a-48a0-94a4-e286cf63570f" alt="吶喊2.0" style="object-position: 1% 70%;">
 <div style="text-align:left;">
@@ -426,8 +474,8 @@ function toggle(id){
 
     <p id="videoDesc3" class="desc" style="display:none;">
         *電腦裝置播放時若沒有人聲，需要關閉「聲音設定」中的「音訊增強」。
-		
-		看完《背著善宰跑》後，我便一直想為這部劇剪一支影片，畢竟已經很久沒有如此喜歡一部作品了。後來在網路上看到別人剪輯的 Call Back，便也想自己嘗試看看。
+
+        看完《背著善宰跑》後，我便一直想為這部劇剪一支影片，畢竟已經很久沒有如此喜歡一部作品了。後來在網路上看到別人剪輯的 Call Back，便也想自己嘗試看看。
 
         這是我第一次用純音樂剪輯 FMV。一開始，我上網搜尋帶有救贖感的 BGM，最後從〈Daylight〉和〈Collapsing World〉兩首歌中，分別試剪了一小段，最終覺得〈Daylight〉更符合自己想呈現的氛圍與節奏，便決定選用它。
 
@@ -464,8 +512,8 @@ function toggle(id){
 
     <p id="videoDesc4" class="desc" style="display:none;">
         *電腦裝置播放時若沒有人聲，需要關閉「聲音設定」中的「音訊增強」。
-		
-		當時我在滑 Instagram 時，偶然看到了其他人剪輯《霧妄拾光》的片段，歌曲與畫面的搭配都很好，尤其喜歡開頭兩人針鋒相對的氛圍，於是抱著好奇的心態去看了這部劇。沒想到看完後，完全被陳都靈的美貌迷得不知天地為何物，便決定替他們這對副 CP 剪一部影片。
+
+        當時我在滑 Instagram 時，偶然看到了其他人剪輯《霧妄拾光》的片段，歌曲與畫面的搭配都很好，尤其喜歡開頭兩人針鋒相對的氛圍，於是抱著好奇的心態去看了這部劇。沒想到看完後，完全被陳都靈的美貌迷得不知天地為何物，便決定替他們這對副 CP 剪一部影片。
 
         接著我立刻打開平板搜尋古風純音樂 BGM，最後選中了《歸零》。其實原本想把這首歌留給其他更喜歡的古裝劇，但轉念一想，自己很少看古裝劇，這次不用也不知道要等到何時，於是便決定使用它。
 
