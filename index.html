@@ -142,20 +142,27 @@ p {
 @media screen and (min-width: 801px) and (max-width: 1200px) {
 
     /* 每排兩張圖片，左右並排 */
+
+    .gallery-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
     .card {
         width: calc(50% - 24px);
         max-width: 380px;
         margin: 8px;
-        display: inline-block;
-        vertical-align: top;
         box-sizing: border-box;
     }
 
     /* 圖片放大，保持比例 */
-    .thumb {
-        width: 100%;
-        height: auto;
-        object-fit: contain;
+     .thumb {
+          width: 100%;
+          aspect-ratio: 480 / 650;
+          height: auto;
+          object-fit: cover;
+          object-position: center;
+          display: block;
     }
 
     /* 影片尺寸 */
@@ -186,6 +193,7 @@ p {
     .music-player button {
         font-size: 14px;
     }
+
 } /* 平板版結束 */
 
 
