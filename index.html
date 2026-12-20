@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>我的作品集</title>
+<title>My Portfolio 🐽</title>
 
 <style>
 * {
@@ -353,6 +353,81 @@ p {
         font-size: 10px;
     }
 }
+
+    /* 標題旁的 Emoji */
+.secret-icon {
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* 滑鼠移過去時變灰、透明 */
+.secret-icon:hover {
+    opacity: 0.4;
+    filter: grayscale(100%);
+    transform: scale(1.1);
+}
+
+/* 灰色背景遮罩 */
+.password-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 999;
+}
+
+/* 密碼輸入框 */
+.password-box {
+    background: #F4F1EA;
+    width: 300px;
+    max-width: 85%;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #5E4739;
+    box-sizing: border-box;
+}
+
+/* 密碼輸入欄 */
+.password-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 15px 0;
+    border: 1px solid #C9B8A6;
+    border-radius: 6px;
+    background: white;
+    font-family: inherit;
+}
+
+/* 按鈕 */
+.password-box button {
+    background: #C9B8A6;
+    color: #5E4739;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.password-box button:hover {
+    opacity: 0.7;
+}
+
+/* 錯誤訊息 */
+.password-error {
+    color: #A14D4D;
+    font-size: 14px;
+}
+    
 </style>
 </head>
 
@@ -363,7 +438,10 @@ p {
 
     <div class="home-content">
 
-        <h1>我的作品集</h1>
+        <h1>
+             My Portfolio
+        <span class="secret-icon" onclick="openPassword()">🐽</span>
+        </h1>
 
         <h4>多媒體學習成果＋其他個人影像作品</h4>
 
@@ -516,6 +594,22 @@ p {
 </section>
 
 
+<!-- 秘密作品頁 -->
+<section id="secretPage" class="screen" style="display:none;">
+
+    <button class="back-button" onclick="show('homePage')">
+        ← 返回首頁
+    </button>
+
+    <h2>秘密作品</h2>
+
+    <p style="text-align:center;">
+        這裡放你的秘密作品內容
+    </p>
+
+</section>
+
+    
 <!-- 影像作品總覽 -->
 <!-- 順序：背著善宰跑、月鱗綺紀、只為尋求丈夫的支持、偽裝戀愛 -->
 <section id="galleryVid" class="screen" style="display:none;">
@@ -728,6 +822,29 @@ p {
     </div>
 </footer>
 
+    <!-- 密碼輸入框 -->
+<div id="password-overlay" class="password-overlay">
+
+    <div class="password-box">
+        <h3>秘密作品</h3>
+
+        <p>請輸入密碼</p>
+
+        <input
+            type="password"
+            id="password-input"
+            placeholder="Password"
+        >
+
+        <br>
+
+        <button onclick="checkPassword()">確認</button>
+        <button onclick="closePassword()">取消</button>
+
+        <p id="password-error" class="password-error"></p>
+    </div>
+
+</div>
 
 <!-- 背景音樂播放器 -->
 <div class="music-player">
@@ -819,6 +936,23 @@ function toggleMusic(btn) {
     }
 }
 
+
+
+function checkPassword() {
+    var password = document.getElementById("password-input").value;
+
+    if (password === "9672") {
+        closePassword();
+        show('secretPage');
+    } else {
+        document.getElementById("password-error").textContent = "密碼錯誤！";
+
+        setTimeout(function() {
+            closePassword();
+        }, 1500);
+    }
+}
+    
 </script>
 
 </body>
