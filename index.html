@@ -12,6 +12,7 @@
 
 body {
     margin: 0;
+    min-height: 100vh;
     background-color: #F4F1EA;
     font-family: '思源宋體', serif;
     color: #5E4739;
@@ -240,6 +241,8 @@ p {
     padding: 13px 0;
     overflow: hidden;
     background: #C9B8A6;
+    position: relative;
+    margin-top: auto;
 }
 
 .scroll-text {
@@ -301,6 +304,10 @@ p {
         bottom: 75px;
         width: 115px;
         padding: 8px 10px;
+    }
+
+    .home-screen {
+     min-height: calc(100vh - 44px);
     }
 }
 
